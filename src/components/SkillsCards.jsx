@@ -1,25 +1,8 @@
 import "./SkillsCards.css";
 
-import frontendImg from "../assets/frontend.png";
-import backendImg from "../assets/backend.png";
-import infrastructureImg from "../assets/infra.png";
-
-import reactIcon from "../icons/react.png";
-import jsIcon from "../icons/js.png";
-import angularIcon from "../icons/angular.png";
-import typescriptIcon from "../icons/typescript.png";
-
-import goIcon from "../icons/go.png";
-import javaIcon from "../icons/java.png";
-import pythonIcon from "../icons/python.png";
-import kotlinIcon from "../icons/kotlin.png";
-import mongodbIcon from "../icons/mongodb.png";
-
-import gitIcon from "../icons/git.png";
-import dockerIcon from "../icons/docker.png";
-import figmaIcon from "../icons/figma.png";
-import postmanIcon from "../icons/postman.png";
-import springIcon from "../icons/spring.png";
+import AdaLovelaceImg from "../assets/AdaLovelace.jpg";
+import HopperImg from "../assets/hopper.jpg";
+import HamiltonImg from "../assets/Hamilton.jpg";
 
 function SkillsCards() {
   return (
@@ -28,64 +11,68 @@ function SkillsCards() {
 
         <div className="skill-card">
           <div className="card-image">
-            <img src={frontendImg} alt="Front-End" />
+            <img src={AdaLovelaceImg} alt="Ada Lovelace" />
           </div>
 
-          <h3>Front-End</h3>
-          <p className="area-label">Desenvolvimento Web</p>
+          <h3>Ada Lovelace</h3>
+          <p className="area-label">Primeira Programadora</p>
           <p className="area-description">
-            Criação de interfaces modernas, responsivas e interativas focadas
-            na melhor experiência do usuário.
+            Ada Lovelace foi a primeira pessoa a criar um algoritmo para uma máquina,
+            sendo considerada a primeira programadora da história.
           </p>
 
-          <div className="languages">
-            <img src={reactIcon} alt="React" />
-            <img src={jsIcon} alt="JavaScript" />
-            <img src={angularIcon} alt="Angular" />
-            <img src={typescriptIcon} alt="TypeScript" />
-          </div>
+          <a
+            className="saiba-mais"
+            href="https://pt.wikipedia.org/wiki/Ada_Lovelace"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Saiba mais →
+          </a>
         </div>
 
         <div className="skill-card">
           <div className="card-image">
-            <img src={backendImg} alt="Back-End" />
+            <img src={HopperImg} alt="Grace Hopper" />
           </div>
 
-          <h3>Back-End</h3>
-          <p className="area-label">Arquitetura & APIs</p>
+          <h3>Grace Hopper</h3>
+          <p className="area-label">Vovó do COBOL</p>
           <p className="area-description">
-            Desenvolvimento de APIs, regras de negócio e integração com banco
-            de dados focando em performance e escalabilidade.
+            Grace Hopper foi pioneira da computação e responsável pela criação
+            do primeiro compilador e pelo desenvolvimento do COBOL.
           </p>
 
-          <div className="languages">
-            <img src={goIcon} alt="Go" />
-            <img src={javaIcon} alt="Java" />
-            <img src={pythonIcon} alt="Python" />
-            <img src={kotlinIcon} alt="Kotlin" />
-            <img src={mongodbIcon} alt="MongoDB" />
-          </div>
+          <a
+            className="saiba-mais"
+            href="https://pt.wikipedia.org/wiki/Grace_Hopper"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Saiba mais →
+          </a>
         </div>
 
         <div className="skill-card">
           <div className="card-image">
-            <img src={infrastructureImg} alt="Infrastructure" />
+            <img src={HamiltonImg} alt="Margaret Hamilton" />
           </div>
 
-          <h3>Infrastructure</h3>
-          <p className="area-label">Ferramentas & Workflow</p>
+          <h3>Margaret Hamilton</h3>
+          <p className="area-label">Engenheira de Software</p>
           <p className="area-description">
-            Ferramentas modernas que otimizam produtividade, versionamento e
-            organização de projetos.
+            Margaret Hamilton liderou o desenvolvimento do software
+            da missão Apollo 11 que levou o homem à Lua.
           </p>
 
-          <div className="languages">
-            <img src={gitIcon} alt="Git" />
-            <img src={dockerIcon} alt="Docker" />
-            <img src={figmaIcon} alt="Figma" />
-            <img src={postmanIcon} alt="Postman" />
-            <img src={springIcon} alt="Spring Boot" />
-          </div>
+          <a
+            className="saiba-mais"
+            href="https://pt.wikipedia.org/wiki/Margaret_Hamilton_(cientista_da_computa%C3%A7%C3%A3o)"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Saiba mais →
+          </a>
         </div>
 
       </div>

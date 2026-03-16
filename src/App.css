@@ -10,7 +10,7 @@ html, body {
   overflow-x: hidden; 
   scroll-behavior: smooth;
   font-family: Arial, sans-serif;
-  background: #0A0A14;
+  background: #0b0f16;
 }
 
 .app {
@@ -41,9 +41,8 @@ html, body {
 .about,
 .highlights,
 .skills-cards,
-.certifications,
-.experience,
-.button {
+.projects
+ {
   position: relative;
   z-index: 2;
 }

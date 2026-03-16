@@ -3,27 +3,24 @@
   width: 100%;
   height: 100vh;
   overflow: hidden;
-
   background-image: url('../assets/Gradient2.png');
   background-repeat: no-repeat;
   background-position: center bottom;
-
   background-size: 100% 100vh;
-
   margin-top: -400px;
 }
 
 .contact-card {
-  position: absolute; 
-  bottom: -60px; 
+  position: absolute;
+  bottom: -40px;
   left: 0;
   width: 100%;
-  height: 300px;
+  height: 180px;
   background: rgba(0, 0, 0, 0.7);
   display: flex;
-  justify-content: flex-start;
-  align-items: flex-start; 
-  padding: 20px 50px;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 30px;
   box-sizing: border-box;
   z-index: 10;
 }
@@ -31,17 +28,17 @@
 .contact-column {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: center;
   margin-right: 50px;
 }
 
 .name-column h1 {
-  font-family: 'Audiowide', cursive;
-  font-size: 28px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
   color: #fff;
   margin: 0;
+  text-align: center;
 }
-
 
 .info-column,
 .links-column {
@@ -49,16 +46,16 @@
   color: #fff;
   display: flex;
   flex-direction: column;
-  gap: 12px; 
+  gap: 12px;
 }
 
 .contact-item {
   display: flex;
   align-items: center;
-  gap: 12px; 
+  gap: 12px;
   padding: 6px 10px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.05); 
+  background: rgba(255, 255, 255, 0.05);
   transition: all 0.3s ease;
   font-size: 15px;
   line-height: 1.4;
@@ -67,7 +64,7 @@
 
 .contact-item:hover {
   background: rgba(255, 255, 255, 0.15);
-  transform: translateX(5px); 
+  transform: translateX(5px);
 }
 
 .contact-item a {
@@ -103,7 +100,7 @@
 }
 
 .contact-links a:hover {
-  background: rgba(255, 105, 180, 0.15); 
+  background: rgba(255, 105, 180, 0.15);
   transform: translateX(5px);
   color: #ff69b4;
 }

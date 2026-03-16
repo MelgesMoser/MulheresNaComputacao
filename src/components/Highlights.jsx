@@ -32,18 +32,18 @@ function Highlights() {
       <div className="highlights-container">
 
         <div className="highlight-item">
-          <Counter target={15} suffix="+" />
-          <p>Projects</p>
+          <Counter target={20} suffix="%+" />
+          <p>Mulheres no Mundo</p>
         </div>
 
         <div className="highlight-item">
-          <Counter target={3} suffix="+" />
-          <p>Years</p>
+          <Counter target={180} suffix="+" />
+          <p>Anos</p>
         </div>
 
         <div className="highlight-item">
-          <Counter target={25} suffix="+" />
-          <p>Technologies</p>
+          <Counter target={10} suffix="+" />
+          <p>Pioneiras</p>
         </div>
 
       </div>

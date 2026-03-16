@@ -1,26 +1,29 @@
 import './Hero.css'
+import logo from '../assets/logo.png'
 
 function Hero() {
   return (
     <section className="hero">
-      <div className="hero-gradient"></div>
 
       <div className="hero-content">
-        <h1 className="hero-title">
-          Hi, I'm <span>Laura</span>
-        </h1>
 
-        <h2 className="hero-subtitle">
-          Desenvolvedora Full Stack
-        </h2>
+        <div className="hero-text-area">
+          <h1 className="hero-title">
+            Elas programam o <span>futuro</span>
+          </h1>
 
-        <p className="hero-text">
-          Apaixonada por criar experiências web e mobile
-          bonitas e funcionais.
-        </p>
+          <p className="hero-text">
+            Conheça mulheres que desafiaram barreiras, inovaram na
+            tecnologia e abriram caminhos para novas gerações na computação.
+          </p>
+        </div>
 
-    
+        <div className="hero-image">
+          <img src={logo} alt="Logo mulheres na tecnologia" />
+        </div>
+
       </div>
+
     </section>
   )
 }

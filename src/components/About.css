@@ -22,7 +22,6 @@
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 
-  background-image: url('../assets/Card1-background.png'); 
   background-size: contain;
   background-position: flex-start;
   background-repeat: no-repeat;
@@ -34,9 +33,9 @@
   inset: 0;
   border-radius: 20px;
   padding: 4px;
-  background: linear-gradient(to bottom, rgba(255,0,120,1), rgba(255,0,120,0));
-  box-shadow: 0 0 20px rgba(255,0,120,0.6),
-              0 0 40px rgba(255,0,120,0.4);
+  background: linear-gradient(to bottom, #96B3DF, #1B2336);
+  box-shadow: 0 0 20px #364775,
+              0 0 40px #364775;
   -webkit-mask: 
       linear-gradient(#fff 0 0) content-box, 
       linear-gradient(#fff 0 0);
@@ -89,7 +88,7 @@
 
 .particle {
   position: absolute;
-  background: rgba(255, 0, 120, 0.5);
+  background: #364775;
   border-radius: 50%;
   opacity: 0;
   animation: float 6s infinite ease-in-out;

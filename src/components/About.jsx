@@ -1,6 +1,5 @@
 import './About.css';
 import { useEffect } from 'react';
-import SideLines from "./SideLines";
 
 function About() {
 
@@ -44,16 +43,16 @@ function About() {
   return (
     <section id="about" className="about">
       <div className="about-container">
-        <h2>I'm a Fullstack Developer.</h2>
-        <h3>Experiência em desenvolvimento Web e Mobile.</h3>
+        <h2>Mulheres que Transformaram a Computação</h2>
+        <h3>Uma homenagem às pioneiras e inovadoras que ajudaram a construir o mundo da tecnologia.</h3>
         <p>
-          Há mais de 3 anos na área de tecnologia.
-        </p>
-        <p>
-          Desenvolvedora Fullstack focada em criar soluções seguras, escaláveis e 
-        </p>
-        <p>
-          alinhadas aos objetivos do negócio.
+          Este site foi criado em celebração ao Dia Internacional da Mulher, 
+          com o objetivo de reconhecer e valorizar as contribuições das mulheres 
+          na história da computação. Desde os primeiros algoritmos até os avanços tecnológicos
+          atuais, diversas mulheres desempenharam um papel fundamental no desenvolvimento 
+          da tecnologia. Suas descobertas, ideias e inovações ajudaram a moldar o mundo 
+          digital que conhecemos hoje e continuam inspirando novas gerações a seguir caminhos 
+          na ciência e na tecnologia.
         </p>
       </div>
 

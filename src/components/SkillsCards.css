@@ -47,7 +47,7 @@
 
   background: linear-gradient(
     to bottom,
-    rgba(255, 0, 120, 1),
+    #96B3DF,
     rgba(255, 0, 120, 0)
   );
 
@@ -62,7 +62,7 @@
 
 .skill-card:hover {
   width: 380px;
-  box-shadow: 0 0 25px rgba(255, 0, 120, 0.5);
+  box-shadow: 0 0 25px #364775;
 }
 
 .card-image {
@@ -85,7 +85,7 @@
 
 .area-label {
   font-size: 14px;
-  color: #ff0078;
+  color: #96B3DF;
   margin-bottom: 10px;
 }
 
@@ -113,4 +113,20 @@
 .skill-card:hover .languages {
   opacity: 1;
   transform: translateX(0);
+}
+
+.saiba-mais {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #96B3DF;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.skill-card:hover .saiba-mais {
+  opacity: 1;
+  transform: translateY(0);
 }
